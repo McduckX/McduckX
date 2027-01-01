@@ -11,7 +11,7 @@
  
  🔭 I’m currently working on **Online Portfolio**
  
- 🌱 I’m currently learning **Python, Java, AWS**
+ 🌱 I’m currently learning **C++, 3D Graphics, Local LLMs**
 
 💬 Ask me about **Anything Code [here](https://github.com/McduckX/McduckX/issues)**
 
@@ -23,7 +23,7 @@
   <a href="mailto:stefan.milinovic25@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
   </a>
-  <a href="http://www.linkedin.com/in/stefan-milinovic-8554442ab" target="_blank">
+  <a href="http://www.linkedin.com/in/stefan-milinovic" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
   </a>
   <!-- <a href="https://salesp07.github.io" target="_blank">
@@ -36,8 +36,8 @@
 <h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
 <br/>
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=vscode,github,git,linux,bash,aws,idea,matlab,postman,maven" />
-    <img src="https://skillicons.dev/icons?i=python,javascript,java,html,css,powershell,replit,unity,ubuntu,arduino,ps" /><br>
+    <img src="https://skillicons.dev/icons?i=cpp,java,python,c,js,ts,bash" />
+    <img src="https://skillicons.dev/icons?i=git,cmake,visualstudio,godot,githubactions,threejs,react,linux,docker" /><br>
 </div>
 
 <br/>
@@ -56,10 +56,10 @@
 <h2 align="center">⚡ Stats ⚡</h2>
 <br>
 <div align=center>
-  <a href="https://git.io/streak-stats"><img width=390 src="https://streak-stats.demolab.com?user=McduckX&theme=algolia&border_radius=10" alt="GitHub Streak" /></a>
-  <img width=390 src="https://github-readme-stats.vercel.app/api?username=McduckX&theme=algolia&show_icons=true&rank_icon=github&border_radius=10" alt="readme stats" />
+  <a href="https://git.io/streak-stats"><img width=390 src="https://streak-stats.demolab.com?user=McduckX&theme=algolia&border_radius=10&disable_animations=true" alt="GitHub Streak" /></a>
+  <img width=390 src="https://raw.githubusercontent.com/McduckX/McduckX/output/stats.svg" alt="readme stats" />
   <br/>
-  <img width=325 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=McduckX&hide=HTML&layout=compact&theme=algolia&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" />
+  <img width=325 align="center" src="https://raw.githubusercontent.com/McduckX/McduckX/output/top-langs.svg" alt="top langs" />
 </div>
 
 <br/><br/>

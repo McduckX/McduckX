@@ -27,6 +27,28 @@ jobs:
       - name: Clone repo
         uses: actions/checkout@v3
     
+      # Stats cards are built here, so they no longer depend on a shared public server
+      - name: Create the output folder
+        run: mkdir -p dist
+
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&theme=algolia&show_icons=true&rank_icon=github&border_radius=10
+          path: dist/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&hide=HTML&layout=compact&theme=algolia&border_radius=10&size_weight=0.5&count_weight=0.5
+          path: dist/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
       - name: Generate the snake files in './dist/'
         uses: Platane/snk@v3
         id: snake-gif
